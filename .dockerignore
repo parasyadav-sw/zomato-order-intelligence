@@ -1,0 +1,6 @@
+.git
+.venv
+__pycache__
+*.pyc
+chroma_store
+logs/predictions.jsonl
