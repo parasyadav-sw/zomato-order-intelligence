@@ -1,0 +1,34 @@
+[
+  {
+    "question": "Do you deliver to London or New York?",
+    "domain": "near_domain"
+  },
+  {
+    "question": "What is the minimum order value required to place a dessert order?",
+    "domain": "near_domain"
+  },
+  {
+    "question": "How much tip percentage goes to the delivery rider on rainy days?",
+    "domain": "near_domain"
+  },
+  {
+    "question": "Can I schedule a restaurant meal delivery three weeks in advance?",
+    "domain": "near_domain"
+  },
+  {
+    "question": "What is the capital of France?",
+    "domain": "far_domain"
+  },
+  {
+    "question": "Who won the 2024 Men's T20 World Cup cricket final?",
+    "domain": "far_domain"
+  },
+  {
+    "question": "How do I invert a singular matrix in NumPy?",
+    "domain": "far_domain"
+  },
+  {
+    "question": "What is the boiling point of liquid nitrogen in Kelvin?",
+    "domain": "far_domain"
+  }
+]

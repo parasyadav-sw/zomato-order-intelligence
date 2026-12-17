@@ -1,0 +1,5 @@
+{
+  "threshold": 0.3,
+  "best_retriever": "rerank",
+  "combined_correct_rate": 0.875
+}
